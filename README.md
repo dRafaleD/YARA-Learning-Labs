@@ -266,8 +266,7 @@ Mevcut lab'ler yalnızca zararsız alıştırma metinleri ve yerel olarak oluşt
 
 Bu repodaki açıklamalar, lab yapısı, alıştırma rule'ları ve örnek dosyalar YARA-Learning-Labs için özel olarak yazılmıştır. ZAYOTEM'e ait malware örnekleri, script'ler veya rule'lar burada yeniden dağıtılmamaktadır. Ayrıntılar için [resources.md](resources.md) dosyasına bakın.
 
-
 ## Latest lab
 
-- **Lab 65 — Per-Group Macro and Micro Detection Averages**
-- [English notes](labs/65-per-group-macro-and-micro-averages/notes.md) · [Türkçe notlar](labs/65-per-group-macro-and-micro-averages/notes.tr.md) · [Python exercise](labs/65-per-group-macro-and-micro-averages/evaluate.py) · [rules.yar](labs/65-per-group-macro-and-micro-averages/rules.yar)
+- **Lab 66 — Per-Group Metric Support and Undefined Rates**
+- [English notes](labs/66-per-group-metric-support-and-undefined-rates/notes.md) · [Türkçe notlar](labs/66-per-group-metric-support-and-undefined-rates/notes.tr.md) · [Exercise](labs/66-per-group-metric-support-and-undefined-rates/evaluate.py)
