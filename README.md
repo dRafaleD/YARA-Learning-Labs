@@ -89,6 +89,7 @@ A YARA match means that a rule's condition was satisfied. It is **not automatica
 | [63 - Grouped Holdout and Corpus Label Conflicts](labs/63-grouped-holdout-and-label-conflicts/notes.md) | Corpus integrity | Detect split overlap and inconsistent labels |
 | [64 - Per-Group Detection Metrics and Aggregate Bias](labs/64-per-group-detection-metrics/notes.md) | Detection metrics | Compare pooled and per-group metrics |
 | [65 - Per-Group Macro and Micro Detection Averages](labs/65-per-group-macro-and-micro-averages/notes.md) | Detection metrics | Macro and micro recall |
+| [66 - Per-Group Metric Support and Undefined Rates](labs/66-per-group-metric-support-and-undefined-rates/notes.md) | Detection metrics | Undefined rates and support |
 
 Future labs will continue gradually with more advanced rule composition, modules, validation, and detection-engineering exercises.
 
@@ -219,6 +220,7 @@ Bir YARA eşleşmesi, rule içindeki koşulun sağlandığını gösterir. Bir d
 | [63 - Gruplu Holdout ve Veri Etiketi Çelişkileri](labs/63-grouped-holdout-and-label-conflicts/notes.tr.md) | Veri bütünlüğü | Küme örtüşmesi ve etiket çelişkisi |
 | [64 - Grup Bazlı Tespit Metrikleri ve Toplam Yanlılığı](labs/64-per-group-detection-metrics/notes.tr.md) | Tespit metrikleri | Grup bazlı ve toplam metrikler |
 | [65 - Grup Bazında Makro ve Mikro Tespit Ortalamaları](labs/65-per-group-macro-and-micro-averages/notes.tr.md) | Tespit metrikleri | Makro ve mikro recall |
+| [66 - Grup Metrik Desteği ve Tanımsız Oranlar](labs/66-per-group-metric-support-and-undefined-rates/notes.tr.md) | Tespit metrikleri | Tanımsız oranlar ve destek |
 
 İlerleyen lab'lerde daha gelişmiş rule composition, module kullanımı, validation ve detection-engineering çalışmaları adım adım eklenecektir.
 
