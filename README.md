@@ -90,6 +90,7 @@ A YARA match means that a rule's condition was satisfied. It is **not automatica
 | [64 - Per-Group Detection Metrics and Aggregate Bias](labs/64-per-group-detection-metrics/notes.md) | Detection metrics | Compare pooled and per-group metrics |
 | [65 - Per-Group Macro and Micro Detection Averages](labs/65-per-group-macro-and-micro-averages/notes.md) | Detection metrics | Macro and micro recall |
 | [66 - Per-Group Metric Support and Undefined Rates](labs/66-per-group-metric-support-and-undefined-rates/notes.md) | Detection metrics | Undefined rates and support |
+| [67 - Recall Confidence and Small Corpora](labs/67-recall-confidence-and-small-corpora/notes.md) | Detection metrics | Wilson confidence interval |
 
 Future labs will continue gradually with more advanced rule composition, modules, validation, and detection-engineering exercises.
 
@@ -221,6 +222,7 @@ Bir YARA eşleşmesi, rule içindeki koşulun sağlandığını gösterir. Bir d
 | [64 - Grup Bazlı Tespit Metrikleri ve Toplam Yanlılığı](labs/64-per-group-detection-metrics/notes.tr.md) | Tespit metrikleri | Grup bazlı ve toplam metrikler |
 | [65 - Grup Bazında Makro ve Mikro Tespit Ortalamaları](labs/65-per-group-macro-and-micro-averages/notes.tr.md) | Tespit metrikleri | Makro ve mikro recall |
 | [66 - Grup Metrik Desteği ve Tanımsız Oranlar](labs/66-per-group-metric-support-and-undefined-rates/notes.tr.md) | Tespit metrikleri | Tanımsız oranlar ve destek |
+| [67 - Recall Güven Aralığı ve Küçük Korpuslar](labs/67-recall-confidence-and-small-corpora/notes.tr.md) | Tespit metrikleri | Wilson güven aralığı |
 
 İlerleyen lab'lerde daha gelişmiş rule composition, module kullanımı, validation ve detection-engineering çalışmaları adım adım eklenecektir.
 
@@ -270,5 +272,5 @@ Bu repodaki açıklamalar, lab yapısı, alıştırma rule'ları ve örnek dosya
 
 ## Latest lab
 
-- **Lab 66 — Per-Group Metric Support and Undefined Rates**
-- [English notes](labs/66-per-group-metric-support-and-undefined-rates/notes.md) · [Türkçe notlar](labs/66-per-group-metric-support-and-undefined-rates/notes.tr.md) · [Exercise](labs/66-per-group-metric-support-and-undefined-rates/evaluate.py)
+- **Lab 67 — Recall Confidence and Small Corpora**
+- [English notes](labs/67-recall-confidence-and-small-corpora/notes.md) · [Türkçe notlar](labs/67-recall-confidence-and-small-corpora/notes.tr.md) · [Exercise](labs/67-recall-confidence-and-small-corpora/evaluate.py) · [Regression tests](labs/67-recall-confidence-and-small-corpora/test_lab.py)
