@@ -93,6 +93,8 @@ A YARA match means that a rule's condition was satisfied. It is **not automatica
 | [67 - Recall Confidence and Small Corpora](labs/67-recall-confidence-and-small-corpora/notes.md) | Detection metrics | Wilson confidence interval |
 | [68 - Paired Detection Regression Metrics](labs/68-paired-detection-regression-metrics/notes.md) | Detection metrics | Paired regression |
 | [69 - Paired Regression Error Categories](labs/69-paired-regression-error-categories/notes.md) | Detection metrics | Error categories |
+| [70 - Regression Confusion Matrix Deltas](labs/70-regression-confusion-matrix-deltas/notes.md) | Detection metrics | Metric comparison |
+| [71 - Regression Metric Denominators](labs/71-regression-metric-denominators/notes.md) | Detection metrics | Metric comparison |
 
 Future labs will continue gradually with more advanced rule composition, modules, validation, and detection-engineering exercises.
 
@@ -227,6 +229,8 @@ Bir YARA eşleşmesi, rule içindeki koşulun sağlandığını gösterir. Bir d
 | [67 - Recall Güven Aralığı ve Küçük Korpuslar](labs/67-recall-confidence-and-small-corpora/notes.tr.md) | Tespit metrikleri | Wilson güven aralığı |
 | [68 - Eşleştirilmiş Tespit Regresyon Metrikleri](labs/68-paired-detection-regression-metrics/notes.tr.md) | Tespit metrikleri | Eşleştirilmiş regresyon |
 | [69 - Eşleştirilmiş Regresyonda Hata Sınıfları](labs/69-paired-regression-error-categories/notes.tr.md) | Tespit metrikleri | Hata sınıfları |
+| [70 - Regresyon karışıklık matrisi farkları](labs/70-regression-confusion-matrix-deltas/notes.tr.md) | Tespit metrikleri | Metrik karşılaştırma |
+| [71 - Regresyon metriklerinde paydalar](labs/71-regression-metric-denominators/notes.tr.md) | Tespit metrikleri | Metrik karşılaştırma |
 
 İlerleyen lab'lerde daha gelişmiş rule composition, module kullanımı, validation ve detection-engineering çalışmaları adım adım eklenecektir.
 
@@ -276,5 +280,5 @@ Bu repodaki açıklamalar, lab yapısı, alıştırma rule'ları ve örnek dosya
 
 ## Latest lab
 
-- **Lab 69 — Paired Regression Error Categories**
-- [English notes](labs/69-paired-regression-error-categories/notes.md) · [Türkçe notlar](labs/69-paired-regression-error-categories/notes.tr.md) · [Exercise](labs/69-paired-regression-error-categories/lab.py) · [Regression tests](labs/69-paired-regression-error-categories/test_lab.py)
+- **Lab 71 — Regression Metric Denominators**
+- [English notes](labs/71-regression-metric-denominators/notes.md) · [Türkçe notlar](labs/71-regression-metric-denominators/notes.tr.md) · [Exercise and checks](labs/71-regression-metric-denominators/lab.py)
