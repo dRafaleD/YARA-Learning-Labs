@@ -95,6 +95,7 @@ A YARA match means that a rule's condition was satisfied. It is **not automatica
 | [69 - Paired Regression Error Categories](labs/69-paired-regression-error-categories/notes.md) | Detection metrics | Error categories |
 | [70 - Regression Confusion Matrix Deltas](labs/70-regression-confusion-matrix-deltas/notes.md) | Detection metrics | Metric comparison |
 | [71 - Regression Metric Denominators](labs/71-regression-metric-denominators/notes.md) | Detection metrics | Metric comparison |
+| [72 - Paired Recall and Scan Error Coverage](labs/72-paired-recall-and-scan-error-coverage/notes.md) | Detection metrics | Scan error coverage |
 
 Future labs will continue gradually with more advanced rule composition, modules, validation, and detection-engineering exercises.
 
@@ -231,6 +232,7 @@ Bir YARA eşleşmesi, rule içindeki koşulun sağlandığını gösterir. Bir d
 | [69 - Eşleştirilmiş Regresyonda Hata Sınıfları](labs/69-paired-regression-error-categories/notes.tr.md) | Tespit metrikleri | Hata sınıfları |
 | [70 - Regresyon karışıklık matrisi farkları](labs/70-regression-confusion-matrix-deltas/notes.tr.md) | Tespit metrikleri | Metrik karşılaştırma |
 | [71 - Regresyon metriklerinde paydalar](labs/71-regression-metric-denominators/notes.tr.md) | Tespit metrikleri | Metrik karşılaştırma |
+| [72 - Eşleştirilmiş Recall ve Tarama Hatası Kapsaması](labs/72-paired-recall-and-scan-error-coverage/notes.tr.md) | Tespit metrikleri | Tarama hatası ve kapsama |
 
 İlerleyen lab'lerde daha gelişmiş rule composition, module kullanımı, validation ve detection-engineering çalışmaları adım adım eklenecektir.
 
@@ -280,5 +282,5 @@ Bu repodaki açıklamalar, lab yapısı, alıştırma rule'ları ve örnek dosya
 
 ## Latest lab
 
-- **Lab 71 — Regression Metric Denominators**
-- [English notes](labs/71-regression-metric-denominators/notes.md) · [Türkçe notlar](labs/71-regression-metric-denominators/notes.tr.md) · [Exercise and checks](labs/71-regression-metric-denominators/lab.py)
+- **Lab 72 — Paired Recall and Scan Error Coverage**
+- [English notes](labs/72-paired-recall-and-scan-error-coverage/notes.md) · [Türkçe notlar](labs/72-paired-recall-and-scan-error-coverage/notes.tr.md) · [Exercise](labs/72-paired-recall-and-scan-error-coverage/lab.py) · [Regression tests](labs/72-paired-recall-and-scan-error-coverage/test_lab.py)
